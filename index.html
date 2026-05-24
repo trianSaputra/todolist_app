@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>-TODO LIST-</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="todo-app">
+      <div class="add-task-container">
+        <form action="">
+          <div class="input-container">
+            <h1>Todo List</h1>
+            <div class="input-group">
+              <input type="text" id="input-task" placeholder="Tambah Tugas" />
+            </div>
+            <div class="priority-buttons">
+              <button type="button" class="priority-btn low active" value="Low">
+                Low
+              </button>
+
+              <button type="button" class="priority-btn medium" value="Medium">
+                Medium
+              </button>
+
+              <button type="button" class="priority-btn high" value="High">
+                High
+              </button>
+            </div>
+          </div>
+          <div class="add-task">
+            <button type="submit" id="add-task">Tambah</button>
+          </div>
+        </form>
+      </div>
+      <div class="list-container">
+        <div class="task-container">
+          <h2>Task List</h2>
+          <ul id="task-list"></ul>
+          <button id="delete-all-task">Delete All</button>
+        </div>
+        <div class="done-container">
+          <h2>Done Lists</h2>
+          <ul id="done-list"></ul>
+          <button id="delete-all-done">Delete All</button>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="index.js"></script>
+</html>
